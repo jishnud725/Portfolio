@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="M Jishnu Das — Unity Game Developer, XR Developer & Multiplayer Specialist. Building immersive games and virtual reality experiences." />
+  <meta name="author" content="M Jishnu Das" />
+  <meta property="og:title" content="M Jishnu Das | Unity & XR Game Developer" />
+  <meta property="og:description" content="Portfolio of M Jishnu Das — Unity, XR & Multiplayer Game Developer." />
+  <meta property="og:type" content="website" />
+  <title>M Jishnu Das | Unity &amp; XR Game Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Lucide icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════ FLOATING NAV (Desktop) ═══ -->
+  <nav class="nav-sidebar glass-card" id="nav-sidebar">
+    <button class="nav-btn active" data-target="hero" title="Home">
+      <svg>
+        <use href="#icon-home" />
+      </svg>
+      <span class="nav-tooltip glass-card">Home</span>
+    </button>
+    <button class="nav-btn" data-target="about" title="About">
+      <svg>
+        <use href="#icon-user" />
+      </svg>
+      <span class="nav-tooltip glass-card">About</span>
+    </button>
+    <button class="nav-btn" data-target="skills" title="Skills">
+      <svg>
+        <use href="#icon-zap" />
+      </svg>
+      <span class="nav-tooltip glass-card">Skills</span>
+    </button>
+    <button class="nav-btn" data-target="projects" title="Projects">
+      <svg>
+        <use href="#icon-gamepad-2" />
+      </svg>
+      <span class="nav-tooltip glass-card">Projects</span>
+    </button>
+    <button class="nav-btn" data-target="experience" title="Experience">
+      <svg>
+        <use href="#icon-briefcase" />
+      </svg>
+      <span class="nav-tooltip glass-card">Experience</span>
+    </button>
+    <button class="nav-btn" data-target="education" title="Education">
+      <svg>
+        <use href="#icon-graduation-cap" />
+      </svg>
+      <span class="nav-tooltip glass-card">Education</span>
+    </button>
+    <button class="nav-btn" data-target="contact" title="Contact">
+      <svg>
+        <use href="#icon-mail" />
+      </svg>
+      <span class="nav-tooltip glass-card">Contact</span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════════════════ MOBILE NAV ═══════════════ -->
+  <nav class="nav-mobile glass-card" id="nav-mobile">
+    <button class="nav-btn active" data-target="hero"><svg data-lucide="home"></svg></button>
+    <button class="nav-btn" data-target="about"><svg data-lucide="user"></svg></button>
+    <button class="nav-btn" data-target="skills"><svg data-lucide="zap"></svg></button>
+    <button class="nav-btn" data-target="projects"><svg data-lucide="gamepad-2"></svg></button>
+    <button class="nav-btn" data-target="experience"><svg data-lucide="briefcase"></svg></button>
+    <button class="nav-btn" data-target="education"><svg data-lucide="graduation-cap"></svg></button>
+    <button class="nav-btn" data-target="contact"><svg data-lucide="mail"></svg></button>
+  </nav>
+
+  <!-- ═══════════════════════════════ HERO ═════════════════════ -->
+  <section id="hero">
+    <!-- particles -->
+    <div class="particle-field" id="particles"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="hero-card glass-card">
+      <!-- Profile image -->
+      <div class="profile-wrap">
+        <div class="profile-glow"></div>
+        <img class="profile-img" src="src/assets/Photo.jpg" alt="M Jishnu Das"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <!-- fallback avatar -->
+        <div
+          style="display:none;position:relative;width:8rem;height:8rem;border-radius:50%;background:linear-gradient(135deg,rgba(0,255,255,.25),rgba(160,64,255,.25));border:2px solid rgba(0,255,255,.4);align-items:center;justify-content:center;">
+          <span
+            style="font-family:'JetBrains Mono',monospace;font-size:2rem;font-weight:800;color:var(--primary);">MJ</span>
+        </div>
+      </div>
+
+      <p class="hero-label font-mono"></p>
+      <h1 class="hero-name">M JISHNU DAS</h1>
+      <p class="hero-role">Unity Game Developer &nbsp;|&nbsp; XR Developer &nbsp;</p>
+      <p class="hero-bio">
+        I build immersive 2D and 3D games using Unity and C# -
+        passionate about gameplay systems, XR experiences, and interactive environments.
+      </p>
+      <div class="hero-btns">
+        <button class="btn btn-primary" data-target="projects">
+          <svg data-lucide="gamepad-2" style="width:1rem;height:1rem;"></svg>
+          Initialize Project View
+        </button>
+        <!-- <a class="btn btn-ghost" href="#" download>
+          <svg data-lucide="download" style="width:1rem;height:1rem;"></svg>
+          Download Schematics (CV)
+        </a> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ════════════════════ -->
+  <section id="about">
+    <div class="section-header">
+      <h2 class="section-title">// ABOUT ME</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="glass-card fade-in-up" style="padding:2rem 2.5rem;">
+      <p class="text-muted" style="line-height:1.8;max-width:56rem;margin-bottom:2rem;">
+        I am a unity developer specializing in Unity and C#, with a strong
+        interest in building immersive VR experiences and interactive games. I develop
+        XR applications, real-time simulations, and 2D/3D games, focusing on smooth gameplay,
+        user interaction, and optimized performance. My work involves implementing game
+        mechanics, XR interactions, and real-time systems to create engaging digital experiences.
+        I am passionate about exploring new technologies in game development, XR, and
+        interactive media to build innovative and impactful projects.
+      </p>
+
+      <div class="highlight-grid">
+        <div class="highlight-item">
+          <svg data-lucide="gamepad-2"></svg>
+          <span>Unity Development</span>
+        </div>
+        <div class="highlight-item">
+          <svg data-lucide="code-2"></svg>
+          <span>C# Programming</span>
+        </div>
+        <div class="highlight-item">
+          <svg data-lucide="globe"></svg>
+          <span>Multiplayer Systems</span>
+        </div>
+        <div class="highlight-item">
+          <svg data-lucide="headset"></svg>
+          <span>XR / VR Development</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SKILLS ═══════════════════ -->
+  <section id="skills">
+    <div class="section-header">
+      <h2 class="section-title">// SKILL MATRIX</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- Game Development -->
+      <div class="glass-card fade-in-up" style="padding:1.75rem;">
+        <h3 class="skill-cat-title"></h3>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Unity</span><span>95%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.95"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>C#</span><span>92%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.92"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Game Mechanics</span><span>88%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.88"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Physics Systems</span><span>85%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.85"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Animation Systems</span><span>82%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.82"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Netcode for GameObjects</span><span>90%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.90"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Git</span><span>90%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.90"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Multiplayer -->
+      <div class="glass-card fade-in-up" style="padding:1.75rem;">
+        <h3 class="skill-cat-title"></h3>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Optimization Techniques</span><span>90%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.90"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>VR Interaction</span><span>90%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.90"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>XR Toolkit</span><span>88%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.88"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Multiplayer Matchmaking</span><span>80%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.80"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Visual Studio</span><span>92%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.92"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>VR UI</span><span>85%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.85"></div>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label-row"><span>Hand Tracking</span><span>85%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.85"></div>
+          </div>
+        </div>
+      </div>
+
+
+
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PROJECTS ═════════════════ -->
+  <section id="projects">
+    <div class="section-header">
+      <h2 class="section-title">// PROJECTS</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="glass-card glass-card-hover project-card fade-in-up">
+        <!-- Carousel Replace Thumb -->
+        <div class="carousel-wrap">
+          <div class="carousel-slides">
+            <div class="carousel-slide">
+              <img src="src/assets/Reversi master/Home.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/Reversi master/Home1.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/Reversi master/GamePlay.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+          </div>
+          <!-- controls -->
+          <button class="carousel-btn prev" aria-label="Previous image"><svg data-lucide="chevron-left"></svg></button>
+          <button class="carousel-btn next" aria-label="Next image"><svg data-lucide="chevron-right"></svg></button>
+          <div class="carousel-dots">
+            <div class="carousel-dot active"></div>
+            <div class="carousel-dot"></div>
+            <div class="carousel-dot"></div>
+          </div>
+        </div>
+
+        <h3 class="project-title">Reversi Master</h3>
+        <p class="project-desc">Reversi Master is a strategy-based board game developed using Unity, inspired by the
+          classic Reversi/Othello gameplay. It features intelligent move validation, turn-based mechanics, and an
+          interactive UI for a smooth user experience. The game focuses on strategic thinking, clean design, and
+          optimized performance, delivering a polished and engaging gameplay experience.</p>
+        <!-- <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Minimax
+            AI</span><span class="tag">Netcode</span></div> -->
+        <div class="project-btns">
+          <a class="btn btn-primary"
+            href="https://play.unity.com/en/games/f63058a9-3e0f-4577-ab30-a589fb1ecf64/reversi-master"><svg
+              data-lucide="external-link"></svg>Play Demo</a>
+          <!-- <a class="btn btn-ghost" href="#"><svg data-lucide="github"></svg>Code</a> -->
+        </div>
+      </div>
+
+      <div class="glass-card glass-card-hover project-card fade-in-up">
+        <div class="carousel-wrap">
+          <div class="carousel-slides">
+            <div class="carousel-slide">
+              <img src="src/assets/City Cab/Home.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/City Cab/Gameplay1.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/City Cab/Gameplay2.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+          </div>
+          <button class="carousel-btn prev" aria-label="Previous image"><svg data-lucide="chevron-left"></svg></button>
+          <button class="carousel-btn next" aria-label="Next image"><svg data-lucide="chevron-right"></svg></button>
+          <div class="carousel-dots">
+            <div class="carousel-dot active"></div>
+            <div class="carousel-dot"></div>
+            <div class="carousel-dot"></div>
+          </div>
+        </div>
+        <h3 class="project-title">City Cab Simulator</h3>
+        <p class="project-desc">City Cab Simulator is a realistic driving simulation game developed using Unity, where
+          players take on the role of a cab driver navigating busy city streets. It features responsive vehicle
+          controls, passenger pickup and drop-off mechanics, and dynamic traffic systems for an immersive experience.
+          The game emphasizes smooth gameplay, environmental detail, and optimized performance, delivering an engaging
+          and lifelike simulation.</p>
+        <!-- <div class="tags"><span class="tag">Unity</span><span class="tag">Photon</span><span class="tag">C#</span><span
+            class="tag">FPS</span></div> -->
+        <div class="project-btns">
+          <a class="btn btn-primary"
+            href="https://play.unity.com/en/games/22b25efb-b587-4cc8-b327-857dcf026bd8/city-cab-simulator"><svg
+              data-lucide="external-link"></svg>Play Demo</a>
+          <!-- <a class="btn btn-ghost" href="#"><svg data-lucide="github"></svg>Code</a> -->
+        </div>
+      </div>
+
+      <div class="glass-card glass-card-hover project-card fade-in-up">
+        <div class="carousel-wrap">
+          <div class="carousel-slides">
+            <div class="carousel-slide">
+              <img src="src/assets/Project Helix/Home.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/Project Helix/Game Play 2.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/Project Helix/Game Play 3.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+          </div>
+          <button class="carousel-btn prev" aria-label="Previous image"><svg data-lucide="chevron-left"></svg></button>
+          <button class="carousel-btn next" aria-label="Next image"><svg data-lucide="chevron-right"></svg></button>
+          <div class="carousel-dots">
+            <div class="carousel-dot active"></div>
+            <div class="carousel-dot"></div>
+            <div class="carousel-dot"></div>
+          </div>
+        </div>
+        <h3 class="project-title">Project Helix</h3>
+        <p class="project-desc">Project Helix is an FPS shooting game developed using Unity, featuring fast-paced combat
+          and engaging level progression. It includes responsive controls, dynamic enemies, and challenging mechanics
+          that test player reflexes and accuracy. The game focuses on smooth performance, clean design, and immersive
+          gameplay, delivering an intense and polished shooting experience.</p>
+        <!-- <div class="tags"><span class="tag">Unity XR</span><span class="tag">VR</span><span class="tag">Hand
+            Tracking</span><span class="tag">Training</span></div> -->
+        <div class="project-btns">
+          <a class="btn btn-primary"
+            href="https://play.unity.com/en/games/61484647-f70c-4d4f-a152-9e9966f095be/the-project-helix"><svg
+              data-lucide="external-link"></svg>Play Demo</a>
+          <!-- <a class="btn btn-ghost" href="#"><svg data-lucide="github"></svg>Code</a> -->
+        </div>
+      </div>
+
+      <div class="glass-card glass-card-hover project-card fade-in-up">
+        <div class="carousel-wrap">
+          <div class="carousel-slides">
+            <div class="carousel-slide">
+              <img src="src/assets/sword of dawn/Home.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/sword of dawn/Gameplay1.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/sword of dawn/Gameplay2.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+          </div>
+          <button class="carousel-btn prev" aria-label="Previous image"><svg data-lucide="chevron-left"></svg></button>
+          <button class="carousel-btn next" aria-label="Next image"><svg data-lucide="chevron-right"></svg></button>
+          <div class="carousel-dots">
+            <div class="carousel-dot active"></div>
+            <div class="carousel-dot"></div>
+            <div class="carousel-dot"></div>
+          </div>
+        </div>
+        <h3 class="project-title">Sword Of Dawn</h3>
+        <p class="project-desc">Sword of Dawn is an action-adventure combat game developed using Unity, featuring
+          immersive melee combat and engaging level progression. It includes responsive sword mechanics, dynamic
+          enemies, and skill-based gameplay that challenges player timing and strategy. The game focuses on smooth
+          performance, polished visuals, and an immersive experience, delivering a compelling and intense combat
+          journey.</p>
+        <!-- <div class="tags"><span class="tag">Unity</span><span class="tag">Firebase</span><span
+            class="tag">IoT</span><span class="tag">Data Viz</span></div> -->
+        <div class="project-btns">
+          <a class="btn btn-primary" href="#"><svg data-lucide="external-link"></svg>Play Demo</a>
+          <!-- <a class="btn btn-ghost" href="#"><svg data-lucide="github"></svg>Code</a> -->
+        </div>
+      </div>
+
+      <div class="glass-card glass-card-hover project-card fade-in-up">
+        <div class="carousel-wrap">
+          <div class="carousel-slides">
+            <div class="carousel-slide">
+              <img src="src/assets/Quest of legends/Home.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/Quest of legends/Home1.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/Quest of legends/Gameplay1.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+          </div>
+          <button class="carousel-btn prev" aria-label="Previous image"><svg data-lucide="chevron-left"></svg></button>
+          <button class="carousel-btn next" aria-label="Next image"><svg data-lucide="chevron-right"></svg></button>
+          <div class="carousel-dots">
+            <div class="carousel-dot active"></div>
+            <div class="carousel-dot"></div>
+            <div class="carousel-dot"></div>
+          </div>
+        </div>
+        <h3 class="project-title">Quest of Legends</h3>
+        <p class="project-desc">Quest of Legends is a real-time multiplayer action game developed using Unity, featuring
+          engaging combat and cooperative gameplay. It utilizes Netcode for GameObjects for real-time player
+          synchronization and interactions. The game includes structured levels and progression systems, focusing on
+          smooth performance, stable networking, and an immersive multiplayer experience.</p>
+        <!-- <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">AI
+            Trees</span><span class="tag">VFX</span></div> -->
+        <div class="project-btns">
+          <a class="btn btn-primary" href="#"><svg data-lucide="external-link"></svg>Play Demo</a>
+          <!-- <a class="btn btn-ghost" href="#"><svg data-lucide="github"></svg>Code</a> -->
+        </div>
+      </div>
+
+      <div class="glass-card glass-card-hover project-card fade-in-up">
+        <div class="carousel-wrap">
+          <div class="carousel-slides">
+            <div class="carousel-slide">
+              <img src="src/assets/RunQuest/Home Screen.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/RunQuest/Gameplay1.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="src/assets/RunQuest/Game Over.png" alt="Project image placeholder" />
+              <div class="carousel-slide-gradient"></div>
+            </div>
+          </div>
+          <button class="carousel-btn prev" aria-label="Previous image"><svg data-lucide="chevron-left"></svg></button>
+          <button class="carousel-btn next" aria-label="Next image"><svg data-lucide="chevron-right"></svg></button>
+          <div class="carousel-dots">
+            <div class="carousel-dot active"></div>
+            <div class="carousel-dot"></div>
+            <div class="carousel-dot"></div>
+          </div>
+        </div>
+        <h3 class="project-title">Run Quest</h3>
+        <p class="project-desc">Run Quest is an endless runner game developed using Unity, featuring fast-paced gameplay
+          and dynamic obstacle mechanics. It includes smooth player controls, increasing difficulty, and engaging level
+          design to challenge player reflexes. The game focuses on optimized performance, clean visuals, and an
+          addictive gameplay loop for an enjoyable experience.</p>
+        <!-- <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">AI
+            Trees</span><span class="tag">VFX</span></div> -->
+        <div class="project-btns">
+          <a class="btn btn-primary"
+            href="https://play.unity.com/en/games/a80c1c50-ebd8-49c5-a9fe-2acecfdabdc2/runquest"><svg
+              data-lucide="external-link"></svg>Play Demo</a>
+          <!-- <a class="btn btn-ghost" href="#"><svg data-lucide="github"></svg>Code</a> -->
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ EXPERIENCE ═══════════════ -->
+  <section id="experience">
+    <div class="section-header">
+      <h2 class="section-title">// EXPERIENCE</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div>
+      <div class="glass-card exp-card fade-in-up">
+        <div class="exp-bar"></div>
+        <div class="exp-header">
+          <div>
+            <div class="exp-role">Junior XR Developer</div>
+            <div class="exp-company">CHRP-INDIA PVT LTD</div>
+          </div>
+          <div class="exp-duration">Jan 2026 – Present</div>
+        </div>
+        <ul class="exp-points">
+          <li class="exp-point"><span class="bullet">▶</span>Developed XR/VR and Windows applications using Unity and C#
+            for
+            interactive simulations and real-time
+            environments.
+          </li>
+          <li class="exp-point"><span class="bullet">▶</span>Implemented XR Interaction Toolkit features such as object
+            grabbing, teleportation, and controller
+            interactions.
+          </li>
+          <li class="exp-point"><span class="bullet">▶</span>Built 3D environments and world-space UI for immersive VR
+            experiences.</li>
+          <li class="exp-point"><span class="bullet">▶</span>Optimized applications for performance, frame rate, and VR
+            device compatibility.
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass-card exp-card fade-in-up">
+        <div class="exp-bar"></div>
+        <div class="exp-header">
+          <div>
+            <div class="exp-role">Associate Game Developer</div>
+            <div class="exp-company">Emergio Games Private Limited</div>
+          </div>
+          <div class="exp-duration">June 2025 - Jan 2026</div>
+        </div>
+        <ul class="exp-points">
+          <li class="exp-point"><span class="bullet">▶</span>Gaining hands-on experience in Unity and C#.
+          </li>
+          <li class="exp-point"><span class="bullet">▶</span>Built real-time multiplayer infrastructure using Netcode
+          </li>
+          <li class="exp-point"><span class="bullet">▶</span>Actively learning gameplay programming, debugging, and game
+            mechanics implementation. </li>
+          <li class="exp-point"><span class="bullet">▶</span>Contributing to small tasks and prototypes while improving
+            technical and teamwork skills.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ EDUCATION ════════════════ -->
+  <section id="education">
+    <div class="section-header">
+      <h2 class="section-title">// KNOWLEDGE BASE</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="edu-grid">
+      <!-- Degrees -->
+      <div class="glass-card fade-in-up" style="padding:1.75rem;">
+        <div class="sub-heading">
+          <svg data-lucide="book-open"></svg> Education
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">MSc Computer Science</div>
+          <div class="edu-school">University of Calicut</div>
+          <div class="edu-year">2022 – 2024</div>
+          <div class="edu-details">Game AI, Advance Coding, Software Engineering</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">BSc Mathematics</div>
+          <div class="edu-school">University of Calicut</div>
+          <div class="edu-year">2019 – 2022</div>
+          <div class="edu-details">Data Structures, Algorithms, Mathematics</div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="glass-card fade-in-up" style="padding:1.75rem;">
+        <div class="sub-heading">
+          <svg data-lucide="award"></svg> Certifications
+        </div>
+        <div class="cert-item"><span class="cert-dot"></span>Project completion certificate on the topic “Placement
+          Prediction and Analysis using Machine
+          Learning</div>
+        <div class="cert-item"><span class="cert-dot"></span>Participated in Generative AI with Google cloud
+          workshop(ICT Academy of Kerala)</div>
+        <div class="cert-item"><span class="cert-dot"></span>Latex Software(YIMS)</div>
+        <div class="cert-item"><span class="cert-dot"></span>Java Basic Assessment(LearnTube)</div>
+      </div>
+    </div>
+
+    <!-- Languages -->
+    <div class="glass-card fade-in-up" style="padding:1.75rem;">
+      <h3 class="skill-cat-title">Languages</h3>
+      <div class="lang-grid">
+        <div>
+          <div class="skill-label-row"><span>English</span><span>90%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.90"></div>
+          </div>
+        </div>
+        <div>
+          <div class="skill-label-row"><span>Malayalam</span><span>100%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="1.00"></div>
+          </div>
+        </div>
+        <div>
+          <div class="skill-label-row"><span>Tamil</span><span>80%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.80"></div>
+          </div>
+        </div>
+        <div>
+          <div class="skill-label-row"><span>Hindi</span><span>70%</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" data-pct="0.70"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ══════════════════ -->
+  <section id="contact">
+    <div class="section-header">
+      <h2 class="section-title">// OPEN CHANNEL</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Links -->
+      <div class="glass-card fade-in-up" style="padding:1.75rem;">
+        <h3 class="skill-cat-title">Direct Links</h3>
+        <a class="contact-link" href="mailto:jishnud725@gmail.com">
+          <svg data-lucide="mail"></svg>
+          <div>
+            <div class="contact-link-label">Email</div>
+            <div class="contact-link-value">jishnud725@gmail.com</div>
+          </div>
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/m-jishnu-das-679394289" target="_blank">
+          <svg data-lucide="linkedin"></svg>
+          <div>
+            <div class="contact-link-label">LinkedIn</div>
+            <div class="contact-link-value">linkedin.com/in/m-jishnu-das-679394289</div>
+          </div>
+        </a>
+        <a class="contact-link" href="https://github.com/jishnud725" target="_blank">
+          <svg data-lucide="github"></svg>
+          <div>
+            <div class="contact-link-label">GitHub</div>
+            <div class="contact-link-value">github.com/jishnud725</div>
+          </div>
+        </a>
+        <a class="contact-link" href="#">
+          <svg data-lucide="globe"></svg>
+          <div>
+            <div class="contact-link-label">Portfolio</div>
+            <div class="contact-link-value">jishnudas.dev</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Form -->
+      <div class="glass-card fade-in-up" style="padding:1.75rem;">
+        <h3 class="skill-cat-title">Send Transmission</h3>
+        <form onsubmit="return false;">
+          <div class="form-group">
+            <label class="form-label" for="name">Name</label>
+            <input class="form-input" id="name" type="text" placeholder="Your callsign" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email</label>
+            <input class="form-input" id="email" type="email" placeholder="your@frequency.com" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Message</label>
+            <textarea class="form-textarea" id="message" rows="4" placeholder="Transmit your message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <svg data-lucide="send" style="width:1rem;height:1rem;"></svg>
+            Transmit
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <p class="footer-note">© 2026 M JISHNU DAS // PORTFOLIO</p>
+  </section>
+
+  <!-- ═══════════════════════════════ SCRIPTS ══════════════════ -->
+  <script>
+    // Init Lucide icons
+    lucide.createIcons();
+
+    // ── Sidebar nav icons (desktop uses SVG use refs which won't work, use data-lucide too)
+    document.querySelectorAll('#nav-sidebar .nav-btn svg').forEach(svg => {
+      const btn = svg.closest('[data-target]');
+      const target = btn?.dataset.target;
+      const map = {
+        hero: 'home', about: 'user', skills: 'zap',
+        projects: 'gamepad-2', experience: 'briefcase',
+        education: 'graduation-cap', contact: 'mail'
+      };
+      if (target && map[target]) {
+        svg.setAttribute('data-lucide', map[target]);
+      }
+    });
+    lucide.createIcons();
+
+    // ── Particles
+    const pf = document.getElementById('particles');
+    for (let i = 0; i < 30; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      p.style.left = Math.random() * 100 + '%';
+      p.style.top = Math.random() * 100 + '%';
+      p.style.setProperty('--dur', (3 + Math.random() * 4) + 's');
+      p.style.setProperty('--delay', (Math.random() * 3) + 's');
+      pf.appendChild(p);
+    }
+
+    // ── Smooth scroll helper
+    function scrollTo(id) {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // ── Nav scroll spy
+    const navSections = ['hero', 'about', 'skills', 'projects', 'experience', 'education', 'contact'];
+    function updateNav() {
+      let closest = navSections[0], minDist = Infinity;
+      navSections.forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const dist = Math.abs(el.getBoundingClientRect().top);
+        if (dist < minDist) { minDist = dist; closest = id; }
+      });
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.target === closest);
+      });
+    }
+    window.addEventListener('scroll', updateNav, { passive: true });
+
+    // ── Nav click (also covers hero CTA buttons with data-target)
+    document.querySelectorAll('[data-target]').forEach(btn => {
+      btn.addEventListener('click', () => scrollTo(btn.dataset.target));
+    });
+
+    // ── Intersection observer — fade-in-up + progress bars
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        el.classList.add('visible');
+        // animate progress bars inside
+        el.querySelectorAll('.progress-fill').forEach(bar => {
+          const pct = parseFloat(bar.dataset.pct || '0');
+          bar.style.width = (pct * 100) + '%';
+          bar.classList.add('animated');
+        });
+        observer.unobserve(el);
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+
+    // Also animate progress bars that are instantly visible
+    document.querySelectorAll('.progress-fill').forEach(bar => {
+      const pct = parseFloat(bar.dataset.pct || '0');
+      bar.style.width = (pct * 100) + '%';
+    });
+
+    // ── Carousel Logic
+    document.querySelectorAll('.carousel-wrap').forEach(wrap => {
+      const slidesContainer = wrap.querySelector('.carousel-slides');
+      const dots = wrap.querySelectorAll('.carousel-dot');
+      const btnPrev = wrap.querySelector('.carousel-btn.prev');
+      const btnNext = wrap.querySelector('.carousel-btn.next');
+
+      let currentIdx = 0;
+      const totalSlides = dots.length; // usually 3
+
+      function goToSlide(idx) {
+        if (idx < 0) idx = totalSlides - 1;
+        if (idx >= totalSlides) idx = 0;
+        currentIdx = idx;
+
+        // Slide container horizontally
+        slidesContainer.style.transform = `translateX(-${currentIdx * 100}%)`;
+
+        // Update dots
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === currentIdx);
+        });
+      }
+
+      btnPrev?.addEventListener('click', (e) => {
+        e.preventDefault();
+        goToSlide(currentIdx - 1);
+      });
+
+      btnNext?.addEventListener('click', (e) => {
+        e.preventDefault();
+        goToSlide(currentIdx + 1);
+      });
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', (e) => {
+          e.preventDefault();
+          goToSlide(i);
+        });
+      });
+    });
+
+    // Refresh Lucide icons for carousels
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>
